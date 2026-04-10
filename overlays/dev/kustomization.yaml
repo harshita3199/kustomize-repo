@@ -1,0 +1,9 @@
+# overlays/dev/kustomization.yaml
+resources:
+  - ../../base
+
+namespace: dev
+
+images:
+  - name: nginx
+    newTag: "1.25"
